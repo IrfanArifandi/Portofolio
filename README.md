@@ -2,7 +2,7 @@
 
 Lulusan **S1 Teknik Informatika** dari **Universitas Stikubank (Semarang, Indonesia)** dengan fokus pada pengembangan antarmuka web modern, *front-end development*, dan pengelolaan proyek berbasis Git/GitHub.
 
-🌐 **Live Portfolio:** [portofolio-irfan-arifandi.vercel.app](https://portofolio-irfan-arifandi.vercel.app)
+🌐 **Live Portfolio:** https://www.irfanarifandi.my.id/
 
 ---
 

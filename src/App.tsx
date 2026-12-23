@@ -97,6 +97,15 @@ export default function App() {
 
   const projects = [
     {
+      title: 'Pesan.in — Sistem Pemesanan & Antrean Berbasis QR Code',
+      description:
+        'Aplikasi web pemesanan mandiri UMKM berbasis QR Code multi-usaha (coffee shop, restoran, dan cafe) dengan sinkronisasi real-time antar tab melalui BroadcastChannel, mencakup menu pelanggan & pembayaran interaktif, portal kasir, layar dapur/barista (KDS), layar antrean TV, serta dashboard admin dan generator QR Code meja.',
+      tags: ['React 19', 'Vite', 'Tailwind CSS', 'BroadcastChannel', 'QR Code', 'Vercel'],
+      image: 'https://raw.githubusercontent.com/IrfanArifandi/Pesan.in-Sistem-Pemesanan-Antrean-Berbasis-QR-Code-/main/docs/screenshots/venue-selector.png',
+      demoUrl: 'https://pesanin-app.vercel.app/',
+      githubUrl: 'https://github.com/IrfanArifandi/Pesan.in-Sistem-Pemesanan-Antrean-Berbasis-QR-Code-',
+    },
+    {
       title: 'Kova — Dashboard Analitik Keuangan & Manajemen Langganan',
       description:
         'Aplikasi web dasbor interaktif untuk mencatat arus kas harian, melacak jadwal jatuh tempo langganan rutin, memantau progres batas anggaran per kategori dengan visualisasi Recharts, serta ekspor/impor cadangan data berbasis localStorage.',
@@ -150,6 +159,14 @@ export default function App() {
       period: '2026 — 2026',
       description:
         'Merancang dan mengembangkan aplikasi web dasbor analitik keuangan serta manajemen langganan rutin (Kova) menggunakan React 19, TypeScript, Tailwind CSS v4, dan Recharts. Dilengkapi fitur ringkasan metrik arus kas, manajemen transaksi dengan validasi React Hook Form + Zod, tracker jadwal jatuh tempo langganan otomatis, visualisasi grafik tren & batas anggaran bulanan, ekspor/impor JSON & CSV, serta dukungan tema terang/gelap dan dwibahasa (ID/EN) berbasis localStorage.',
+    },
+    {
+      role: 'Self Project (Web Development)',
+      company: 'QR Ordering & Queue System - Pesan.in',
+      location: 'Semarang, Indonesia',
+      period: '2026 — 2026',
+      description:
+        'Merancang dan mengembangkan aplikasi web pemesanan mandiri serta manajemen antrean UMKM berbasis QR Code (Pesan.in) menggunakan React 19, Vite 6, Tailwind CSS v4, dan library qrcode. Mendukung mode multi-usaha (coffee shop, restoran, dan cafe) dengan sinkronisasi real-time via BroadcastChannel & localStorage, alur pelanggan (kustomisasi varian, pembayaran QRIS/E-Wallet/Kasir, poin loyalitas), portal kasir & cetak struk, layar dapur/barista (KDS) dengan FIFO dan SLA timer, layar antrean TV, serta dashboard admin berbasis peran lengkap dengan generator QR Code meja.',
     },
   ];
 
@@ -268,7 +285,7 @@ export default function App() {
                 <div className="text-xs text-zinc-400 mt-1">Pengalaman Magang & Project</div>
               </div>
               <div className="p-3.5 rounded-md border border-zinc-800 bg-zinc-950">
-                <div className="text-xl font-bold text-white font-mono">3+</div>
+                <div className="text-xl font-bold text-white font-mono">4+</div>
                 <div className="text-xs text-zinc-400 mt-1">Project Selesai</div>
               </div>
             </div>

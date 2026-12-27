@@ -97,6 +97,15 @@ export default function App() {
 
   const projects = [
     {
+      title: 'MonoFrame — Web Photobooth 3D & Editor Kolase',
+      description:
+        'Aplikasi web photobooth berbasis browser dengan hero terowongan 3D WebGL (React Three Fiber & Three.js), 6 template kolase rasio 9:16, 5 warna bingkai & 3 filter analog real-time, efek subjek pop-out on-device menggunakan MediaPipe Selfie Segmenter, ekspor PNG 1080×1920 via Canvas API, serta galeri lokal berbasis IndexedDB.',
+      tags: ['React 19', 'TypeScript', 'Three.js', 'MediaPipe', 'Vite', 'Vercel'],
+      image: 'https://raw.githubusercontent.com/IrfanArifandi/Photobooth-MonoFrame/main/docs/screenshots/desktop-hero.png',
+      demoUrl: 'https://mono-frame-photobooth.vercel.app/',
+      githubUrl: 'https://github.com/IrfanArifandi/Photobooth-MonoFrame',
+    },
+    {
       title: 'Pesan.in — Sistem Pemesanan & Antrean Berbasis QR Code',
       description:
         'Aplikasi web pemesanan mandiri UMKM berbasis QR Code multi-usaha (coffee shop, restoran, dan cafe) dengan sinkronisasi real-time antar tab melalui BroadcastChannel, mencakup menu pelanggan & pembayaran interaktif, portal kasir, layar dapur/barista (KDS), layar antrean TV, serta dashboard admin dan generator QR Code meja.',
@@ -167,6 +176,14 @@ export default function App() {
       period: '2026 — 2026',
       description:
         'Merancang dan mengembangkan aplikasi web pemesanan mandiri serta manajemen antrean UMKM berbasis QR Code (Pesan.in) menggunakan React 19, Vite 6, Tailwind CSS v4, dan library qrcode. Mendukung mode multi-usaha (coffee shop, restoran, dan cafe) dengan sinkronisasi real-time via BroadcastChannel & localStorage, alur pelanggan (kustomisasi varian, pembayaran QRIS/E-Wallet/Kasir, poin loyalitas), portal kasir & cetak struk, layar dapur/barista (KDS) dengan FIFO dan SLA timer, layar antrean TV, serta dashboard admin berbasis peran lengkap dengan generator QR Code meja.',
+    },
+    {
+      role: 'Self Project (Web Development)',
+      company: 'Web Photobooth 3D - MonoFrame',
+      location: 'Semarang, Indonesia',
+      period: '2026 — 2026',
+      description:
+        'Merancang dan mengembangkan aplikasi web photobooth modern (MonoFrame) menggunakan React 19, TypeScript, Vite 7, Three.js / React Three Fiber, dan GSAP ScrollTrigger. Menghadirkan pengalaman terowongan 3D WebGL interaktif, 6 template kolase 9:16 dengan 5 warna bingkai dan 3 filter analog real-time, segmentasi subjek on-device untuk efek pop-out melalui MediaPipe Selfie Segmenter (WASM + TFLite lokal tanpa upload server), pengambilan kamera getUserMedia dengan timer & countdown, ekspor PNG 1080×1920 berbasis HTML5 Canvas API, serta galeri lokal IndexedDB.',
     },
   ];
 
@@ -285,7 +302,7 @@ export default function App() {
                 <div className="text-xs text-zinc-400 mt-1">Pengalaman Magang & Project</div>
               </div>
               <div className="p-3.5 rounded-md border border-zinc-800 bg-zinc-950">
-                <div className="text-xl font-bold text-white font-mono">4+</div>
+                <div className="text-xl font-bold text-white font-mono">5+</div>
                 <div className="text-xs text-zinc-400 mt-1">Project Selesai</div>
               </div>
             </div>
